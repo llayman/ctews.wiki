@@ -15,3 +15,14 @@ character-set-client-handshake = FALSE
 character-set-server = utf8mb4
 collation-server = utf8mb4_unicode_ci
 ```
+
+```
+CREATE TABLE `twitter` (
+ `id` int(11) NOT NULL AUTO_INCREMENT,
+ `tweet_id` varchar(250) DEFAULT NULL,
+ `screen_name` varchar(128) DEFAULT NULL,
+ `created_at` timestamp NULL DEFAULT NULL,
+ `text` text,
+ PRIMARY KEY (`id`)
+) ENGINE=InnoDB AUTO_INCREMENT=56 DEFAULT CHARSET=utf8mb4 COLLATE utf8mb4_unicode_ci;
+```
