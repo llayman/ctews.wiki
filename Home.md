@@ -2,7 +2,7 @@ Welcome to the ctews wiki!
 
 * sudo apt-get install libmysqlclient-dev
 * pip install mysql-python tweepy python-dateutil
-* nano /etc/mysql/my.cnf
+* https://mathiasbynens.be/notes/mysql-utf8mb4 - nano /etc/mysql/my.cnf
 ```
 [client]
 default-character-set = utf8mb4
