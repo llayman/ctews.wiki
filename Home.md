@@ -13,7 +13,8 @@ Welcome to the ctews wiki!
     * https://docs.mongodb.com/manual/administration/security-checklist/
     * https://www.cyberciti.biz/faq/how-to-secure-mongodb-nosql-production-database/
 * `sudo apt-get install libmysqlclient-dev`
-* pip install mysql-python tweepy python-dateutil pymongo
+* `pip3 install tweepy python-dateutil pymongo`
+* https://github.com/PyMySQL/mysqlclient-python
 * https://mathiasbynens.be/notes/mysql-utf8mb4 - nano /etc/mysql/my.cnf
 ```
 [client]
