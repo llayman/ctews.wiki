@@ -1,5 +1,6 @@
 Welcome to the ctews wiki!
 
+* http://pythondata.com/collecting-storing-tweets-python-mysql/
 * sudo apt-get install libmysqlclient-dev
 * pip install mysql-python tweepy python-dateutil
 * https://mathiasbynens.be/notes/mysql-utf8mb4 - nano /etc/mysql/my.cnf
