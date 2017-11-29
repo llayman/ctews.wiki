@@ -1,6 +1,7 @@
 Welcome to the ctews wiki!
+* `sudo apt-get install python3-dev`
 * PyCharm
-    * `sudo apt-get install libxrender1 libxtst6 libxi6'
+    * `sudo apt-get install libxrender1 libxtst6 libxi6`
 * http://pythondata.com/collecting-storing-tweets-python-mysql/
 * MongoDB
     * `sudo apt-get install sysfsutils`
