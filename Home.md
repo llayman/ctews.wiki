@@ -1,7 +1,13 @@
 Welcome to the ctews wiki!
 
 * http://pythondata.com/collecting-storing-tweets-python-mysql/
-* https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+* MongoDB
+    * `sudo apt-get install sysfsutils`
+    * Append to '/etc/sysfs.conf' to line 'kernel/mm/transparent_hugepage/enabled = never'. Reboot
+    * https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/
+    ```sudo systemctl enable mongod.service
+       sudo systemctl daemon-reload
+    ```
     * https://docs.mongodb.com/manual/administration/security-checklist/
     * https://www.cyberciti.biz/faq/how-to-secure-mongodb-nosql-production-database/
 * sudo apt-get install libmysqlclient-dev
