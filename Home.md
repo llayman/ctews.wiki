@@ -1,5 +1,6 @@
 Welcome to the ctews wiki!
-
+* PyCharm
+    * `sudo apt-get install libxrender1 libxtst6 libxi6'
 * http://pythondata.com/collecting-storing-tweets-python-mysql/
 * MongoDB
     * `sudo apt-get install sysfsutils`
