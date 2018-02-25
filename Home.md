@@ -42,9 +42,9 @@ CREATE TABLE `twitter` (
 ) ENGINE=InnoDB AUTO_INCREMENT=56 DEFAULT CHARSET=utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 * Apache
-  *`sudo apt-get install apache2`
-  *`sudo apt-get install libapache2-mod-wsgi-py3`
-  *Create a conf file in `/etc/apache2/sites-available/` with 
+    *`sudo apt-get install apache2`
+    *`sudo apt-get install libapache2-mod-wsgi-py3`
+    *Create a conf file in `/etc/apache2/sites-available/` with 
 ```
 <virtualhost *:80>
     ServerName ctews.site
@@ -61,7 +61,7 @@ CREATE TABLE `twitter` (
     ErrorLog /var/www/ctews/log/error.log
 </virtualhost>
 ```
-  *`/etc/init.d/apache2 restart`
-  *`sudo a2ensite <filename>.conf`
-  *Permissions must be assigned to the apache user controlling the app
-  *`sudo chown -R www-data <directory>`
+    *`/etc/init.d/apache2 restart`
+    *`sudo a2ensite <filename>.conf`
+    *Permissions must be assigned to the apache user controlling the app
+    *`sudo chown -R www-data <directory>`
