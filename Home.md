@@ -61,7 +61,7 @@ CREATE TABLE `twitter` (
     ErrorLog /var/www/ctews/log/error.log
 </virtualhost>
 ```
-    * `/etc/init.d/apache2 restart`
-    * `sudo a2ensite <filename>.conf`
-    * Permissions must be assigned to the apache user controlling the app
-    * `sudo chown -R www-data <directory>`
+* `/etc/init.d/apache2 restart`
+* `sudo a2ensite <filename>.conf`
+* Permissions must be assigned to the apache user controlling the app
+* `sudo chown -R www-data <directory>`
